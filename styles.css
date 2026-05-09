@@ -1,0 +1,12 @@
+ul {
+    padding: auto;
+}
+
+.button {
+    background-color: orange;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: whitesmoke;
+    font-weight: bolder;
+    padding: 7.5px;
+    margin: auto;
+}
